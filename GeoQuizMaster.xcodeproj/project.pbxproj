@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		040C719C1BB1B5A9497AE09A /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A89B4219718BA318FB2B72 /* Extensions.swift */; };
+		04E50F0802F9FDE4E0F9D9FE /* PaywallScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A02B45C42D9A1874EB8B7DF /* PaywallScreen.swift */; };
+		0AA3280FE9737F98074383E6 /* GeoQuizMasterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5EA71E2574517C61F3FD454 /* GeoQuizMasterTests.swift */; };
+		0BE1C2642C17DC2501B1B256 /* QuizCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEB80AEE9CC426D55E56AFEE /* QuizCategory.swift */; };
+		154846FB7C99CCF4AEC3D0DC /* DemoQuizScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3256A322E694BA3D0151BD08 /* DemoQuizScreen.swift */; };
+		30CB0D2C77381E5570308223 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_BF510F69-48BB-4C99-9BCF-D9BF93BDED96" /* ContentView.swift */; };
+		3602FAEF5684B2F9EE690C33 /* PremiumPreviewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5E184D400DAF28566633A4F /* PremiumPreviewScreen.swift */; };
+		364C790244B579CE1C47896B /* RegionQuizScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CFA163607F6D600F6D03D41 /* RegionQuizScreen.swift */; };
+		36A5CBAF275995E1A85AB1A3 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250928A0497DC58AD99CDFC6 /* OnboardingView.swift */; };
+		3D73FE992BE2329224AB9946 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8684773571DA08FA127B2D6 /* QuizView.swift */; };
+		45A315DE8CA49CD95E3BA411 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144EA66305BFCC0AAB55D972 /* SettingsView.swift */; };
+		538B6B628DEF70A3DE834A23 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA836EAE72943DD4DD41B96 /* Question.swift */; };
+		5FE173A586C2C95F7408E198 /* WelcomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 860E4F4278790A31659BFF02 /* WelcomeScreen.swift */; };
+		682CF5EB3DB96B3BABFAA597 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF17EF7F0EB2670E37595A89 /* SubscriptionManager.swift */; };
+		8DAD3CF444DC536AE821574C /* GoalQuizScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED40DAFA0AF8C3086857AF3 /* GoalQuizScreen.swift */; };
+		9EE5382A0E5BF1CBB74F4AC8 /* CategoriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C6A943183F50D632BBE4AD4 /* CategoriesView.swift */; };
+		AB09D9FC822FED3641A0FCDD /* QuizHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B4B995A2B9DB3FE7771007 /* QuizHomeView.swift */; };
+		AE6EC66EEABD04AED2B1ABAA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_5DB60166-142E-472E-9A97-C6D29481F86F" /* Assets.xcassets */; };
+		AE7743DB78EB389374A7C6AE /* UserProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F4AEA2370F4610AE9EF337 /* UserProgress.swift */; };
+		B1463EB845D0FB2255E4EC09 /* GeographyData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6FD63ABA9C177B65D2FC03 /* GeographyData.swift */; };
+		C9CDC35FB44605A5372C0E5B /* GeoQuizMasterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_8189A41F-1C9F-4244-94A2-2AD187357C40" /* GeoQuizMasterApp.swift */; };
+		EA11E526886F7CF89DA3E070 /* ProgressDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD943A19F4B5470473A19D54 /* ProgressDashboardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		72E9439785C82CEC1AF33489 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB73311F4246445EE21C950C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8B1DA0D09F746B1439BE550;
+			remoteInfo = GeoQuizMaster;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01A89B4219718BA318FB2B72 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		0C6A943183F50D632BBE4AD4 /* CategoriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesView.swift; sourceTree = "<group>"; };
+		13F72A12DAF0DC082B4D533B /* GeoQuizMasterTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GeoQuizMasterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		144EA66305BFCC0AAB55D972 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		250928A0497DC58AD99CDFC6 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		3256A322E694BA3D0151BD08 /* DemoQuizScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoQuizScreen.swift; sourceTree = "<group>"; };
+		3CFA163607F6D600F6D03D41 /* RegionQuizScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionQuizScreen.swift; sourceTree = "<group>"; };
+		3ED40DAFA0AF8C3086857AF3 /* GoalQuizScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalQuizScreen.swift; sourceTree = "<group>"; };
+		4B6FD63ABA9C177B65D2FC03 /* GeographyData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeographyData.swift; sourceTree = "<group>"; };
+		6A02B45C42D9A1874EB8B7DF /* PaywallScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallScreen.swift; sourceTree = "<group>"; };
+		860E4F4278790A31659BFF02 /* WelcomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeScreen.swift; sourceTree = "<group>"; };
+		9AA836EAE72943DD4DD41B96 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		A7B4B995A2B9DB3FE7771007 /* QuizHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizHomeView.swift; sourceTree = "<group>"; };
+		BD943A19F4B5470473A19D54 /* ProgressDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressDashboardView.swift; sourceTree = "<group>"; };
+		BF17EF7F0EB2670E37595A89 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		CC81485C407FB5C8B0AC4E65 /* GeoQuizMaster.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GeoQuizMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEB80AEE9CC426D55E56AFEE /* QuizCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizCategory.swift; sourceTree = "<group>"; };
+		E8684773571DA08FA127B2D6 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		F5E184D400DAF28566633A4F /* PremiumPreviewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumPreviewScreen.swift; sourceTree = "<group>"; };
+		F5EA71E2574517C61F3FD454 /* GeoQuizMasterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoQuizMasterTests.swift; sourceTree = "<group>"; };
+		F9F4AEA2370F4610AE9EF337 /* UserProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProgress.swift; sourceTree = "<group>"; };
+		"TEMP_5DB60166-142E-472E-9A97-C6D29481F86F" /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		"TEMP_8189A41F-1C9F-4244-94A2-2AD187357C40" /* GeoQuizMasterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoQuizMasterApp.swift; sourceTree = "<group>"; };
+		"TEMP_BF510F69-48BB-4C99-9BCF-D9BF93BDED96" /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A7D4598FFEAAD8A6219A572 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				144EA66305BFCC0AAB55D972 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		118E2267B386611F8ED53692 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC81485C407FB5C8B0AC4E65 /* GeoQuizMaster.app */,
+				13F72A12DAF0DC082B4D533B /* GeoQuizMasterTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2C360BD21CE0F133A9779C73 = {
+			isa = PBXGroup;
+			children = (
+				F1262B361D1AC660EC6EA3AA /* Categories */,
+				B4F02EBAE99F7468BD7CBD9E /* Components */,
+				7783766B1D9AB856179222E9 /* Models */,
+				43ACB1C1204024DE3BFA4A88 /* Onboarding */,
+				9DA278907B7A8152471987B5 /* Premium */,
+				DDCBC245F738A6491A946443 /* Progress */,
+				7B27B992B52EDB20146B0B24 /* Quiz */,
+				0A7D4598FFEAAD8A6219A572 /* Settings */,
+				54578F55C1D9972699901A85 /* Tests */,
+				118E2267B386611F8ED53692 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		43ACB1C1204024DE3BFA4A88 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				3256A322E694BA3D0151BD08 /* DemoQuizScreen.swift */,
+				3ED40DAFA0AF8C3086857AF3 /* GoalQuizScreen.swift */,
+				250928A0497DC58AD99CDFC6 /* OnboardingView.swift */,
+				6A02B45C42D9A1874EB8B7DF /* PaywallScreen.swift */,
+				F5E184D400DAF28566633A4F /* PremiumPreviewScreen.swift */,
+				3CFA163607F6D600F6D03D41 /* RegionQuizScreen.swift */,
+				860E4F4278790A31659BFF02 /* WelcomeScreen.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		54578F55C1D9972699901A85 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				F5EA71E2574517C61F3FD454 /* GeoQuizMasterTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		7783766B1D9AB856179222E9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4B6FD63ABA9C177B65D2FC03 /* GeographyData.swift */,
+				9AA836EAE72943DD4DD41B96 /* Question.swift */,
+				DEB80AEE9CC426D55E56AFEE /* QuizCategory.swift */,
+				F9F4AEA2370F4610AE9EF337 /* UserProgress.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7B27B992B52EDB20146B0B24 /* Quiz */ = {
+			isa = PBXGroup;
+			children = (
+				A7B4B995A2B9DB3FE7771007 /* QuizHomeView.swift */,
+				E8684773571DA08FA127B2D6 /* QuizView.swift */,
+			);
+			path = Quiz;
+			sourceTree = "<group>";
+		};
+		9DA278907B7A8152471987B5 /* Premium */ = {
+			isa = PBXGroup;
+			children = (
+				BF17EF7F0EB2670E37595A89 /* SubscriptionManager.swift */,
+			);
+			path = Premium;
+			sourceTree = "<group>";
+		};
+		B4F02EBAE99F7468BD7CBD9E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				01A89B4219718BA318FB2B72 /* Extensions.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		DDCBC245F738A6491A946443 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				BD943A19F4B5470473A19D54 /* ProgressDashboardView.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		F1262B361D1AC660EC6EA3AA /* Categories */ = {
+			isa = PBXGroup;
+			children = (
+				0C6A943183F50D632BBE4AD4 /* CategoriesView.swift */,
+			);
+			path = Categories;
+			sourceTree = "<group>";
+		};
+		"TEMP_398784A1-EEAE-4968-BF3F-27FD88B0EB9A" /* GeoQuizMaster */ = {
+			isa = PBXGroup;
+			children = (
+				"TEMP_8189A41F-1C9F-4244-94A2-2AD187357C40" /* GeoQuizMasterApp.swift */,
+				"TEMP_5DB60166-142E-472E-9A97-C6D29481F86F" /* Assets.xcassets */,
+				"TEMP_BF510F69-48BB-4C99-9BCF-D9BF93BDED96" /* ContentView.swift */,
+				0A7D4598FFEAAD8A6219A572 /* Settings */,
+				DDCBC245F738A6491A946443 /* Progress */,
+				7B27B992B52EDB20146B0B24 /* Quiz */,
+				7783766B1D9AB856179222E9 /* Models */,
+				B4F02EBAE99F7468BD7CBD9E /* Components */,
+				F1262B361D1AC660EC6EA3AA /* Categories */,
+				9DA278907B7A8152471987B5 /* Premium */,
+				43ACB1C1204024DE3BFA4A88 /* Onboarding */,
+			);
+			path = GeoQuizMaster;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9003CCA66A6656E127829CA9 /* GeoQuizMasterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A67A58C7DE9A430A05D6355 /* Build configuration list for PBXNativeTarget "GeoQuizMasterTests" */;
+			buildPhases = (
+				F098EE416B4306ED404E15EA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9CB1210163BA52498F1D820E /* PBXTargetDependency */,
+			);
+			name = GeoQuizMasterTests;
+			packageProductDependencies = (
+			);
+			productName = GeoQuizMasterTests;
+			productReference = 13F72A12DAF0DC082B4D533B /* GeoQuizMasterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D8B1DA0D09F746B1439BE550 /* GeoQuizMaster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38C7BDF33D2D47306A14FE8E /* Build configuration list for PBXNativeTarget "GeoQuizMaster" */;
+			buildPhases = (
+				FF46DFF95735D07F201FCE36 /* Sources */,
+				503296A2C8C3852F0CFCBE25 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GeoQuizMaster;
+			packageProductDependencies = (
+			);
+			productName = GeoQuizMaster;
+			productReference = CC81485C407FB5C8B0AC4E65 /* GeoQuizMaster.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BB73311F4246445EE21C950C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9003CCA66A6656E127829CA9 = {
+						DevelopmentTeam = 7277AB8379;
+						ProvisioningStyle = Automatic;
+					};
+					D8B1DA0D09F746B1439BE550 = {
+						DevelopmentTeam = 7277AB8379;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F1331C6B0519467BC29D0B1E /* Build configuration list for PBXProject "GeoQuizMaster" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2C360BD21CE0F133A9779C73;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D8B1DA0D09F746B1439BE550 /* GeoQuizMaster */,
+				9003CCA66A6656E127829CA9 /* GeoQuizMasterTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		503296A2C8C3852F0CFCBE25 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE6EC66EEABD04AED2B1ABAA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F098EE416B4306ED404E15EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AA3280FE9737F98074383E6 /* GeoQuizMasterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF46DFF95735D07F201FCE36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EE5382A0E5BF1CBB74F4AC8 /* CategoriesView.swift in Sources */,
+				30CB0D2C77381E5570308223 /* ContentView.swift in Sources */,
+				154846FB7C99CCF4AEC3D0DC /* DemoQuizScreen.swift in Sources */,
+				040C719C1BB1B5A9497AE09A /* Extensions.swift in Sources */,
+				C9CDC35FB44605A5372C0E5B /* GeoQuizMasterApp.swift in Sources */,
+				B1463EB845D0FB2255E4EC09 /* GeographyData.swift in Sources */,
+				8DAD3CF444DC536AE821574C /* GoalQuizScreen.swift in Sources */,
+				36A5CBAF275995E1A85AB1A3 /* OnboardingView.swift in Sources */,
+				04E50F0802F9FDE4E0F9D9FE /* PaywallScreen.swift in Sources */,
+				3602FAEF5684B2F9EE690C33 /* PremiumPreviewScreen.swift in Sources */,
+				EA11E526886F7CF89DA3E070 /* ProgressDashboardView.swift in Sources */,
+				538B6B628DEF70A3DE834A23 /* Question.swift in Sources */,
+				0BE1C2642C17DC2501B1B256 /* QuizCategory.swift in Sources */,
+				AB09D9FC822FED3641A0FCDD /* QuizHomeView.swift in Sources */,
+				3D73FE992BE2329224AB9946 /* QuizView.swift in Sources */,
+				364C790244B579CE1C47896B /* RegionQuizScreen.swift in Sources */,
+				45A315DE8CA49CD95E3BA411 /* SettingsView.swift in Sources */,
+				682CF5EB3DB96B3BABFAA597 /* SubscriptionManager.swift in Sources */,
+				AE7743DB78EB389374A7C6AE /* UserProgress.swift in Sources */,
+				5FE173A586C2C95F7408E198 /* WelcomeScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9CB1210163BA52498F1D820E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8B1DA0D09F746B1439BE550 /* GeoQuizMaster */;
+			targetProxy = 72E9439785C82CEC1AF33489 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		277403136DB8147EA4CE18C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2AF2B66202559B2C7E31061A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6F2FEE1EDEF7A9AC5C393309 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 7277AB8379;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sebastiandoyle.geoquizmaster.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeoQuizMaster.app/GeoQuizMaster";
+			};
+			name = Release;
+		};
+		8F9960949B384F1674B11ADF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7277AB8379;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = build/GeoQuizMaster.xcarchive/Products/Applications/GeoQuizMaster.app/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Geography Quiz";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sebastiandoyle.geoquizmaster;
+				PRODUCT_NAME = GeoQuizMaster;
+				SDKROOT = iphoneos;
+				SUPPORTED_DESTINATIONS = "iPhone, iPad";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A5E1099997A0744F60CDE6D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 7277AB8379;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sebastiandoyle.geoquizmaster.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeoQuizMaster.app/GeoQuizMaster";
+			};
+			name = Debug;
+		};
+		BB8FC4B9E37F48322FF3E555 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7277AB8379;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = build/GeoQuizMaster.xcarchive/Products/Applications/GeoQuizMaster.app/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Geography Quiz";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sebastiandoyle.geoquizmaster;
+				PRODUCT_NAME = GeoQuizMaster;
+				SDKROOT = iphoneos;
+				SUPPORTED_DESTINATIONS = "iPhone, iPad";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		38C7BDF33D2D47306A14FE8E /* Build configuration list for PBXNativeTarget "GeoQuizMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F9960949B384F1674B11ADF /* Debug */,
+				BB8FC4B9E37F48322FF3E555 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A67A58C7DE9A430A05D6355 /* Build configuration list for PBXNativeTarget "GeoQuizMasterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5E1099997A0744F60CDE6D7 /* Debug */,
+				6F2FEE1EDEF7A9AC5C393309 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1331C6B0519467BC29D0B1E /* Build configuration list for PBXProject "GeoQuizMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				277403136DB8147EA4CE18C2 /* Debug */,
+				2AF2B66202559B2C7E31061A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BB73311F4246445EE21C950C /* Project object */;
+}
